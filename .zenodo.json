@@ -1,0 +1,29 @@
+{
+  "creators": [
+    {
+      "name": "Cantekin, Mete",
+      "orcid": "0009-0001-6990-6340",
+      "affiliation": "Istanbul Beykent University; Istanbul Nişantaşı University"
+    },
+    {
+      "name": "İnce, İbrahim Furkan",
+      "orcid": "0000-0003-1570-875X",
+      "affiliation": "Istanbul Beykent University"
+    }
+  ],
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "notes": "No funding was received for this work. The work derives from Mete Cantekin's doctoral research at Istanbul Beykent University.",
+  "title": "Route-based scoring for multi-aircraft eVTOL missions with a fixed PPO policy: code and supplementary material",
+  "keywords": [
+    "eVTOL",
+    "LIMULUS",
+    "route scoring",
+    "proximal policy optimization",
+    "thermal risk"
+  ],
+  "description": "<p>Five supplementary archives contain simulation summaries and Python checks for four-aircraft missions. The release separates development cases from paired comparisons in eight evaluation worlds and a thermal pilot in four additional worlds. The checks reproduce reported comparisons from the supplied records. The simulator, full flight traces and policy weights are excluded.</p><p>Python code is licensed under MIT. Data and documentation are licensed under CC BY 4.0.</p>"
+}

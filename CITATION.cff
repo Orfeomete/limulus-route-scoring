@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Route-based scoring for multi-aircraft eVTOL missions with a fixed PPO policy: code and supplementary material"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/Orfeomete/limulus-route-scoring"
+authors:
+  - family-names: Cantekin
+    given-names: Mete
+    orcid: "https://orcid.org/0009-0001-6990-6340"
+    affiliation: "Istanbul Beykent University; Istanbul Nişantaşı University"
+  - family-names: İnce
+    given-names: İbrahim Furkan
+    orcid: "https://orcid.org/0000-0003-1570-875X"
+    affiliation: "Istanbul Beykent University"
+keywords:
+  - eVTOL
+  - LIMULUS
+  - route scoring
+  - proximal policy optimization
+  - thermal risk
